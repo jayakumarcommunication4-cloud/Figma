@@ -35,7 +35,7 @@ Select the specific frame while generating code using Anima plugin.
 
 ## CODE:
 
-    <!DOCTYPE html>
+  <!DOCTYPE html>
 <html>
 <head>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
