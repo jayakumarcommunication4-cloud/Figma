@@ -48,7 +48,7 @@ Select the specific frame while generating code using Anima plugin.
 </body>
 </html>
 
-css
+style.css
 
 .image {
   width: 639px;
@@ -67,7 +67,8 @@ css
 
 
 ## OUTPUT:
-<img width="1920" height="1080" alt="Screenshot (114)" src="https://github.com/user-attachments/assets/b0ee51c2-714f-4576-831f-67c10b592bf0" />
+<img width="1920" height="1080" alt="Screenshot (114)" src="https://github.com/user-attachments/assets/d83b7887-4910-4625-b6ed-c28d111580fa" />
+
 
 
 ## RESULT:
