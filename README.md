@@ -48,22 +48,7 @@ Select the specific frame while generating code using Anima plugin.
 </body>
 </html>
 
-style.css
 
-.image {
-  width: 639px;
-  height: 483px;
-}
-
-.image .download {
-  position: fixed;
-  top: 0;
-  left: 0;
-  width: 639px;
-  height: 483px;
-  aspect-ratio: 1.32;
-  object-fit: cover;
-}
 
 
 ## OUTPUT:
