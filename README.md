@@ -34,7 +34,7 @@ Link frames to show navigation or interactions.
 Select the specific frame while generating code using Anima plugin.
 
 ## CODE:
-
+```
   <!DOCTYPE html>
 <html>
 <head>
@@ -48,28 +48,17 @@ Select the specific frame while generating code using Anima plugin.
 </body>
 </html>
 
-style.css
+```
 
-.image {
-  width: 639px;
-  height: 483px;
-}
 
-.image .download {
-  position: fixed;
-  top: 0;
-  left: 0;
-  width: 639px;
-  height: 483px;
-  aspect-ratio: 1.32;
-  object-fit: cover;
-}
+
+
 
 
 
 
 ## OUTPUT:
-<img width="1920" height="1080" alt="Screenshot (114)" src="https://github.com/user-attachments/assets/d83b7887-4910-4625-b6ed-c28d111580fa" />
+![alt text](<Screenshot (114).png>)
 
 
 
